@@ -1,0 +1,10 @@
+Emirhan Tekin
+Icredible
+Linux komutları uygulaması
+
+nano deneme.txt
+crtl o
+enter
+ctrl x
+cat nano deneme.txt
+nano açıkken ctrl w yapıp kelime arayabiliyorum
